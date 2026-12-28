@@ -1,5 +1,7 @@
 # Kabilan Ramachandran — Finance Portfolio (Job Portfolio Site)
 
+> Prepared as a board would read it: numbers first, method after.
+
 ![Finance portfolio cover](outputs/dashboard.png)
 
 > Recruiter-facing portfolio for FP&A Analyst / Senior Accountant roles in Dubai.
